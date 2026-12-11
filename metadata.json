@@ -1,0 +1,6 @@
+{
+  "name": "MedVista — Doctor Appointment Booking System",
+  "description": "A comprehensive healthcare appointment booking and clinic management platform with patient scheduling, doctor availability calendars, and role-based clinical administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
